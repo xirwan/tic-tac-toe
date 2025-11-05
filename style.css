@@ -1,0 +1,64 @@
+:root {
+  font-size: 1rem;
+  --background-color: #00adb5;
+  --text-color: #eeeeee;
+  --black: #222831;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Roboto", sans-serif;
+  color: var(--text-color);
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--background-color);
+}
+
+.container {
+  display: grid;
+  justify-content: center;
+  justify-items: center;
+  background-color: var(--background-color);
+  gap: 10px;
+}
+
+.board {
+  width: 450px;
+  height: 450px;
+  display: grid;
+  grid-template-rows: 1fr 1fr 1fr;
+  background-color: var(--text-color);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.board > div > .cell {
+  width: 150px;
+  height: 150px;
+  padding: 10px;
+  color: var(--black);
+  border: 2px solid var(--black);
+  font-size: 7rem;
+  text-align: center;
+  line-height: normal;
+  cursor: pointer;
+}
+
+.cell:hover {
+  background-color: var(--background-color);
+}
+
+.play-button {
+  background-color: var(--text-color);
+  color: var(--background-color);
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 10px ;
+  cursor: pointer;
+}
